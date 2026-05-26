@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Handlee&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500&display=swap');
+@import './variables.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-inter);
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+}
+
+/* Subtle Grain Texture Overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.02;
+  z-index: 9999;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Typography Utility Classes */
+.font-handlee {
+  font-family: var(--font-handlee);
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+.font-space {
+  font-family: var(--font-space);
+}
+
+/* Section Heading Styles */
+.section-header {
+  position: relative;
+  display: inline-block;
+}
+
+.section-title {
+  font-size: 32px;
+  background-color: var(--theme-card-bg);
+  color: var(--theme-text);
+  padding: 12px 32px;
+  border-left: 4px solid var(--color-branding-orange);
+  border-top: 1px solid var(--theme-border);
+  border-right: 1px solid var(--theme-border);
+  border-bottom: 1px solid var(--theme-border);
+  box-shadow: var(--shadow-orange-glow);
+  display: inline-block;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(232, 80, 2, 0.05) 0%, rgba(0, 0, 0, 0) 100%);
+  pointer-events: none;
+}
+
+.section-header img {
+  filter: invert(35%) sepia(98%) saturate(4529%) hue-rotate(12deg) brightness(98%) contrast(106%);
+  opacity: 0.8;
+}
+
+
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-white);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-black);
+  border-radius: 4px;
+}

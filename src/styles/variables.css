@@ -1,0 +1,55 @@
+:root {
+  /* Colors */
+  --color-black: #0C0C0C;
+  --color-pure-black: #000000;
+  --color-white: #FFFFFF;
+  
+  --color-pink: #FFC9F0;
+  --color-pink-border: #F384D4;
+  --color-pink-dark: #F072CD;
+  --color-pink-dark-border: #DB4A90;
+
+  --color-yellow: #FFE68C;
+  --color-yellow-border: #EECD56;
+
+  --color-blue: #9DDCFF;
+  --color-blue-border: #5AB5E8;
+
+  /* Branding Gradient */
+  --gradient-1: #000000;
+  --gradient-2: #C10801;
+  --gradient-3: #F16001;
+  --gradient-4: #D9C3AB;
+  --branding-gradient: linear-gradient(135deg, var(--gradient-1), var(--gradient-2), var(--gradient-3), var(--gradient-4));
+  --branding-glow: radial-gradient(circle, rgba(232, 80, 2, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+
+  --color-branding-orange: #E85002;
+
+  /* Typography */
+  --font-handlee: 'Handlee', cursive;
+  --font-inter: 'Inter', sans-serif;
+  --font-space: 'Space Grotesk', sans-serif;
+
+  /* Spacing & Borders */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 26.85px;
+  --border-width-thin: 0.5px;
+  --border-width-thick: 3px;
+  --border-width-xl: 5px;
+
+  /* Theme */
+  --theme-bg: #000000;
+  --theme-text: #F9F9F9;
+  --theme-text-muted: #646464;
+  --theme-text-secondary: #A7A7A7;
+  --theme-card-bg: #333333;
+  --theme-border: #646464;
+  --theme-divider: #A7A7A7;
+
+  /* Shadows & Glows */
+  --shadow-sm: 0px 4px 20px 0px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0px 8px 30px 0px rgba(0, 0, 0, 0.6);
+  --shadow-orange-glow: 0px 0px 30px 0px rgba(232, 80, 2, 0.2);
+  --shadow-orange-soft: 0px 0px 15px 0px rgba(232, 80, 2, 0.1);
+}
